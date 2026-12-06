@@ -55,3 +55,7 @@ Apagué la interfaz de R1 hacia R2 (`shutdown` en G0/1). OSPF detectó la caída
 - El **Router ID** identifica a cada router dentro de OSPF. Es mejor fijarlo a mano para que no cambie.
 - Un diseño con **enlaces redundantes** junto con un protocolo de estado de enlace da alta disponibilidad sin hacer nada manual: la red se recupera sola en segundos.
 - `passive-interface` hacia la LAN evita enviar hellos donde no hay routers, y eso también es una buena práctica de seguridad.
+
+---
+
+[⬅️ Volver al índice](../README.md)

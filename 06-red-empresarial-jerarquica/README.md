@@ -117,3 +117,7 @@ Red con R1 (2911), SW1 y SW2 (2960) y una **PC-ADMIN** que representa de forma c
 - Segmentar por **VLAN** y administrar solo por **SSH** con usuarios locales, banners y timeouts reduce mucho la superficie de ataque.
 - **NTP** y **Syslog** son clave para la respuesta a incidentes: sin hora sincronizada y logs centralizados es muy difícil reconstruir qué pasó.
 - La **automatización** (controladores, JSON y API REST) conecta las redes con lo que hago como desarrollador. Las mismas peticiones HTTP que uso en mis aplicaciones sirven para administrar infraestructura.
+
+---
+
+[⬅️ Volver al índice](../README.md)

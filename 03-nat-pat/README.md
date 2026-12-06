@@ -55,3 +55,7 @@ ip nat inside source list 1 interface GigabitEthernet0/1 overload
 
 ## 🧠 Lo que aprendí
 PAT es lo que se usa casi siempre por la escasez de IPv4, y NAT estático sigue siendo necesario para publicar servicios. También vi que NAT **no es un mecanismo de seguridad**: oculta las direcciones internas, pero el filtrado lo tienen que hacer las ACL o el firewall.
+
+---
+
+[⬅️ Volver al índice](../README.md)

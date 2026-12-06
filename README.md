@@ -1,4 +1,4 @@
-# 🌐 Enterprise Networking Labs
+<p align="center"><img src="./assets/banner.svg" alt="Enterprise Networking Labs" width="100%"></p>
 
 Laboratorios de **redes empresariales, seguridad y automatización** que hice en Cisco Packet Tracer durante el curso *Redes de Datos 3 (CCNA 3 – Enterprise Networking, Security & Automation)* del Tecnólogo en Ciberseguridad del ITLA.
 

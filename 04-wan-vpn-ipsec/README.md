@@ -87,3 +87,7 @@ R2-B lleva la configuración en espejo: la ACL invertida y el peer 200.10.10.2.
 
 ## 🧠 Lo que aprendí
 Una WAN con rutas estáticas conecta las sedes, pero el tráfico viaja en claro por un medio que no controlamos. Con IPsec cada pieza tiene su función: la ACL define *qué* se protege, ISAKMP *cómo* se autentican los extremos, el transform-set *cómo* se cifra y el crypto map lo une todo en la interfaz. Así se logra **confidencialidad, integridad y autenticación** sobre Internet.
+
+---
+
+[⬅️ Volver al índice](../README.md)

@@ -69,3 +69,7 @@ Simulación de tráfico HTTP y congestión para ver cómo se clasifican los paqu
 Sin QoS, el router atiende los paquetes en el orden en que llegan: si la red se llena, una llamada espera en la misma fila que una descarga y aparecen cortes y retrasos. Con **LLQ** la voz tiene una cola de prioridad estricta y los datos un ancho de banda garantizado. **La QoS no hace la red más rápida, la hace más inteligente:** decide qué tráfico no puede esperar.
 
 > Nota: la central telefónica no se pudo configurar por una limitación de licencia de Packet Tracer, pero eso no afectó al objetivo de QoS.
+
+---
+
+[⬅️ Volver al índice](../README.md)

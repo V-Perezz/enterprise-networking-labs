@@ -73,3 +73,7 @@ ip access-list standard ADMIN-VTY
 
 ## 🧠 Lo que aprendí
 Restringir el acceso VTY a la red de administración y aislar a los invitados son controles sencillos, pero cortan buena parte de los vectores de ataque internos que identifiqué en el análisis. Una ACL mal ubicada o con el orden equivocado puede dejar sin servicio a usuarios legítimos o, peor, permitir más de la cuenta.
+
+---
+
+[⬅️ Volver al índice](../README.md)
